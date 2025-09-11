@@ -1,9 +1,7 @@
-import Exercicios.Exercicio2.Produto;
-import Exercicios.Exercicio3.Livro;
 import Exercicios.Exercicio4.Aluno;
 
 import java.util.ArrayList;
-import java.util.Comparator;
+import java.util.LinkedList;
 import java.util.List;
 
 public class Main {
@@ -61,6 +59,12 @@ public class Main {
         Aluno aluno4 = new Aluno();
         aluno4.setNome("Olivia");
 
+        List<Aluno> listaAlunos = new LinkedList();
+        listaAlunos.add(aluno1);
+        listaAlunos.add(aluno2);
+        listaAlunos.add(aluno3);
+        listaAlunos.add(aluno4);
+
         List<Integer> notasAluno1 = new ArrayList<>();
         notasAluno1.add(7);
         notasAluno1.add(4);
@@ -68,9 +72,60 @@ public class Main {
         notasAluno1.add(8);
 
         int somaNotas = 0;
+        int contador = 0;
         for (Integer notas : notasAluno1) {
             somaNotas += notas;
+            contador++;
+        }
+        aluno1.setNota(somaNotas / contador);
 
+        List<Integer> notasAluno2 = new ArrayList<>();
+        notasAluno1.add(5);
+        notasAluno1.add(6);
+        notasAluno1.add(4);
+        notasAluno1.add(7);
+
+        somaNotas = 0;
+        contador = 0;
+        for (Integer notas : notasAluno2) {
+            somaNotas += notas;
+            contador++;
+        }
+        aluno2.setNota(somaNotas / contador);
+
+        List<Integer> notasAluno3 = new ArrayList<>();
+        notasAluno1.add(2);
+        notasAluno1.add(2);
+        notasAluno1.add(1);
+        notasAluno1.add(4);
+
+        somaNotas = 0;
+        contador = 0;
+        for (Integer notas : notasAluno3) {
+            somaNotas += notas;
+            contador++;
+        }
+        aluno3.setNota(somaNotas / contador);
+
+        List<Integer> notasAluno4 = new ArrayList<>();
+        notasAluno1.add(10);
+        notasAluno1.add(9);
+        notasAluno1.add(8);
+        notasAluno1.add(10);
+
+        somaNotas = 0;
+        contador = 0;
+        for (Integer notas : notasAluno4) {
+            somaNotas += notas;
+            contador++;
+        }
+        aluno3.setNota(somaNotas / contador);
+
+        System.out.println("Aprovados:");
+        for (Aluno alunos : listaAlunos) {
+            if (alunos.getNota() >= 7){
+                System.out.println(alunos.getNome());
+            }
 
 
         }
