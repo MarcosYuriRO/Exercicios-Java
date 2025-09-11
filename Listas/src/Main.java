@@ -1,12 +1,15 @@
+import Exercicios.Exercicio2.Produto;
+import Exercicios.Exercicio3.Livro;
 import Exercicios.Exercicio4.Aluno;
 
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.LinkedList;
 import java.util.List;
 
 public class Main {
     public static void main(String[] args) {
-    //Exercício 2:
+        //Exercício 2:
         /*Produto produto1 = new Produto();
         produto1.setNome("Óculos");
         produto1.setPreco(45);
@@ -27,7 +30,7 @@ public class Main {
         listaDeProdutos.sort(Comparator.comparing(Produto::getPreco));
         System.out.println("Produto mais caro: " + listaDeProdutos.getLast().getNome());*/
 
-    //Exercício 3:
+        //Exercício 3:
         /*Livro livro1 = new Livro("Turma da Mônica (Volume 500)", "Maurício de Souza", 2014);
         Livro livro2 = new Livro("Memórias Póstumas de Bras Cubas", "Machado de Assis", 1920);
         Livro livro3 = new Livro("Harry Potter e a Pedra Filosofal", "J.K Rowlling", 1990);
@@ -50,7 +53,7 @@ public class Main {
         }*/
 
         //Exercício 4:
-        Aluno aluno1 = new Aluno();
+        /*Aluno aluno1 = new Aluno();
         aluno1.setNome("Pedro");
         Aluno aluno2 = new Aluno();
         aluno2.setNome("Maria");
@@ -77,7 +80,7 @@ public class Main {
             somaNotas += notas;
             contador++;
         }
-        aluno1.setNota(somaNotas / contador);
+        aluno1.setNota((double) somaNotas / contador);
 
         List<Integer> notasAluno2 = new ArrayList<>();
         notasAluno1.add(5);
@@ -91,7 +94,7 @@ public class Main {
             somaNotas += notas;
             contador++;
         }
-        aluno2.setNota(somaNotas / contador);
+        aluno2.setNota((double) somaNotas / contador);
 
         List<Integer> notasAluno3 = new ArrayList<>();
         notasAluno1.add(2);
@@ -105,7 +108,7 @@ public class Main {
             somaNotas += notas;
             contador++;
         }
-        aluno3.setNota(somaNotas / contador);
+        aluno3.setNota((double) somaNotas / contador);
 
         List<Integer> notasAluno4 = new ArrayList<>();
         notasAluno1.add(10);
@@ -119,16 +122,14 @@ public class Main {
             somaNotas += notas;
             contador++;
         }
-        aluno3.setNota(somaNotas / contador);
+        aluno3.setNota((double) somaNotas / contador);
 
         System.out.println("Aprovados:");
         for (Aluno alunos : listaAlunos) {
             if (alunos.getNota() >= 7){
                 System.out.println(alunos.getNome());
             }
-
-
-        }
+        }*/
 
     }
 }
