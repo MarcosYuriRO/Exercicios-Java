@@ -67,6 +67,13 @@ public class Main {
         notasAluno1.add(6);
         notasAluno1.add(8);
 
+        int somaNotas = 0;
+        for (Integer notas : notasAluno1) {
+            somaNotas += notas;
+
+
+
+        }
 
     }
 }
