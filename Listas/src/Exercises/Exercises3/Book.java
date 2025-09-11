@@ -1,4 +1,4 @@
-package Exercicios.Exercicio3;
+package Exercises.Exercises3;
 
 public class Book {
     private String title;

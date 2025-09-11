@@ -1,13 +1,3 @@
-import Exercicios.Exercicio2.Product;
-import Exercicios.Exercicio3.Book;
-import Exercicios.Exercicio4.Student;
-
-
-import java.util.ArrayList;
-import java.util.Comparator;
-import java.util.LinkedList;
-import java.util.List;
-
 public class Main {
     public static void main(String[] args) {
         //Exercício 2:
