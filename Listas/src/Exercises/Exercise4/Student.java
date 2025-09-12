@@ -1,4 +1,4 @@
-package Exercises.Exercises4;
+package Exercises.Exercise4;
 
 public class Student {
     private String name;

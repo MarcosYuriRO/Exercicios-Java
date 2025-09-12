@@ -1,4 +1,4 @@
-package Exercises.Exercises3;
+package Exercises.Exercise3;
 
 public class Book {
     private String title;
@@ -9,6 +9,11 @@ public class Book {
         this.title = title;
         this.author = author;
         this.yearPublication = yearPublication;
+    }
+
+    @Override
+    public String toString() {
+        return this.getTitle() + " (" + this.getAuthor() + ")";
     }
 
     //Getters e Setters:
